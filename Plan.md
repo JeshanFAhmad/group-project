@@ -1,121 +1,102 @@
-# IS117 Group Project Plan — Everyday
+# Group Project Plan — Online Bookstore Websites
 
 ## 1. Project Overview
 
-Our group is working on **Everyday**, a simple white T-shirt brand focused on comfortable, affordable, and minimal clothing.
+Our group is working on two online bookstore websites designed to help college students browse textbooks, find books, and practice placing orders.
 
-**Target audience:** College students who want simple, affordable clothing for everyday use.
+The purpose of this project is to develop, test, and improve our websites while practicing web development, GitHub collaboration, user experience design, and peer feedback.
 
-**Main goal:** Develop and compare two versions of an online storefront while practicing website development, GitHub collaboration, user testing, and providing constructive feedback on other websites.
+**Main goal:** Create functional and easy-to-use online bookstore websites with book catalogs, shopping carts, and demo checkout experiences.
 
-Our group will also create and review separate website projects to gain experience with different layouts, features, and user experiences.
+## 2. Website Projects
 
-## 2. Research and Design
+### Website A — undergrad. (Ceren Salem)
 
-We researched clothing brands such as UNIQLO, Hanes, Gildan, and American Apparel to understand their products, pricing, branding, and website designs.
+**GitHub Repository:** https://github.com/cs0759/Group-Business-A  
+**Live Website:** https://cs0759.github.io/Group-Business-A/
 
-Our design focuses on:
-- Simple layouts and neutral colors.
-- Clear product descriptions and pricing.
-- Easy-to-read text and navigation.
-- A clean and accessible shopping experience.
-- Responsive layouts for desktop and mobile devices.
+This website is an online bookstore concept called undergrad., designed around college students and affordable reading materials.
 
-## 3. Website Versions
+Main features include:
+- A catalog of 10 selected books.
+- Book searches by title, author, and ISBN.
+- Subject filters for Psychology, Technology, Philosophy, and Literature.
+- Individual book detail views.
+- Shopping cart with quantity controls.
+- Cart information saved using browser localStorage.
+- Demo checkout with shipping and simulated payment options.
+- Order confirmation screen.
 
-We created two versions of the Everyday website to compare different design approaches.
+### Website B — Campus Books (Jeshan F. Ahmad)
 
-- **Version A:** A simple product-focused storefront featuring the white T-shirt, pricing, size selection, and demo shopping bag.
-- **Version B:** An alternative storefront with a different layout and greater emphasis on branding and product presentation.
+**GitHub Repository:** https://github.com/JeshanFAhmad/textbook-store  
+**Live Website:** https://jeshanfahmad.github.io/textbook-store/
 
-We will compare both versions using functionality, appearance, navigation, and user feedback to determine which provides the better shopping experience.
+This website is an online bookstore designed to make finding and preparing for college textbooks easier.
 
-## 4. Additional Group Websites
+Main features include:
+- A homepage introducing the bookstore.
+- A textbook collection with book listings.
+- Search functionality for textbooks, subjects, and authors.
+- A shopping cart that displays selected books.
+- Quantity controls and cart totals.
+- A separate checkout page.
+- An order summary and demo order confirmation.
 
-Alongside Everyday, each group member contributes to developing and reviewing additional websites.
+The website is a coursework demonstration. It does not process real purchases or payments.
 
-### Ceren Salem — Campus Shelf
-- Created the Group-Business-A repository.
-- Developed Campus Shelf, a bookstore demonstration website.
-- Includes book browsing, search, subject filters, book details, shopping cart, and simulated checkout.
-- Provides feedback on Jeshan's website through GitHub issues.
+## 3. Target Audience
 
-**Repository:** https://github.com/cs0759/Group-Business-A  
-**Website:** https://cs0759.github.io/Group-Business-A/
+Both websites are designed primarily for college students who need to find textbooks and other course materials.
 
-### Jeshan F. Ahmad — Textbook Store
-- Created the Textbook Store repository.
-- Developed a bookstore website for browsing textbooks, adding items to a shopping cart, and demonstrating the checkout process.
-- Provides design and functionality feedback on Ceren's website through GitHub issues.
+The websites aim to make browsing books, reviewing selections, and organizing a potential purchase straightforward.
 
-**Repository:** https://github.com/JeshanFAhmad/textbook-store  
-**Website:** https://jeshanfahmad.github.io/textbook-store/
+## 4. User Stories
 
-### Timothy Bailey — Testing and Feedback
-- Tests the group members' websites.
-- Helps identify usability and functionality issues.
-- Provides suggestions for improving website designs.
-- Assists with writing constructive GitHub issue feedback.
+1. As a student, I want to browse available books so I can find textbooks and other reading materials.
+2. As a student, I want to search for books so I can find a specific title, author, or subject.
+3. As a student, I want to add books to my shopping cart so I can keep track of the books I am interested in.
+4. As a student, I want to change quantities and review my cart so I can check my selections before checkout.
 
-## 5. Main Features
+## 5. Group Responsibilities
 
-The Everyday website will focus on:
-- Viewing the white T-shirt and its price.
-- Selecting a size (S, M, L, or XL).
-- Adding products to a demo shopping bag.
-- Exploring different styling options.
-- Supporting desktop and mobile layouts.
-
-The additional bookstore projects demonstrate other e-commerce features, including:
-- Browsing and searching for textbooks.
-- Viewing product information.
-- Adding items to a shopping cart.
-- Adjusting cart quantities.
-- Completing a simulated checkout.
-
-All shopping and checkout functionality is for demonstration purposes. No real payments or purchases are processed.
+| Group Member | Responsibilities |
+|---|---|
+| Ceren Salem | Develop and maintain the undergrad. bookstore website, manage its GitHub repository, and provide feedback on Jeshan's website. |
+| Jeshan F. Ahmad | Develop and maintain the Campus Books website, manage its GitHub repository, and provide feedback on Ceren's website. |
+| Timothy Bailey | Test both websites, identify potential problems, and help write feedback issues for improvements. |
 
 ## 6. Testing and Feedback
 
-We will test our websites and exchange feedback through GitHub issues.
+Our group will test both websites and use GitHub Issues to document suggestions and possible improvements.
 
-Our testing process will focus on:
-- Whether websites are easy to navigate.
-- Whether important features work correctly.
-- Whether shopping carts and checkout demonstrations function properly.
-- Whether layouts work on desktop and mobile devices.
-- Whether branding, typography, and visual design are consistent.
-- Identifying improvements that can be made through feedback.
+Testing will focus on:
 
-Each member will review other members' websites and provide constructive suggestions. We will use the feedback to make improvements and track changes through GitHub repositories and issues.
+- **Navigation:** Making sure users can move between the homepage, book listings, cart, and checkout.
+- **Search:** Checking that search results match the user's input.
+- **Shopping cart:** Testing adding books, removing books, changing quantities, and calculating totals.
+- **Checkout:** Making sure the demo checkout works and displays the correct order information.
+- **Responsive design:** Checking that both websites work on desktop and mobile screens.
+- **Visual design:** Reviewing typography, colors, spacing, images, and overall branding.
+- **Accessibility:** Checking keyboard navigation, readable text, and form labels.
 
-## 7. Team Responsibilities
+Ceren and Jeshan will exchange feedback issues for each other's repositories. Timothy will help test both websites and contribute additional feedback.
 
-| Team Member | Main Responsibilities |
-|---|---|
-| Jeshan F. Ahmad | Website development, Textbook Store development, and feedback for Ceren |
-| Ceren Salem | Campus Shelf development, repository management, and feedback for Jeshan |
-| Timothy Bailey | Website testing, identifying issues, and assisting with feedback writing |
+## 7. GitHub and Deployment
 
-All members contribute to reviewing websites and improving the overall quality of the projects.
+Both websites are hosted using GitHub Pages.
 
-## 8. Project Links
+- Ceren's repository: https://github.com/cs0759/Group-Business-A
+- Ceren's deployed website: https://cs0759.github.io/Group-Business-A/
+- Jeshan's repository: https://github.com/JeshanFAhmad/textbook-store
+- Jeshan's deployed website: https://jeshanfahmad.github.io/textbook-store/
 
-### Everyday Research and Websites
-- [Research Repository](https://github.com/JeshanFAhmad/117-white-tshirt-reasearch)
-- [Portfolio Repository](https://github.com/JeshanFAhmad/is117-portfolio)
-- [Version A Website](https://jeshanfahmad.github.io/is117-my-brand-studio/)
-- [Version B Website](https://jeshanfahmad.github.io/is117-my-brand-studio-versionB/)
-- [Project Documentation](https://github.com/JeshanFAhmad/117-white-tshirt-reasearch/blob/main/Documentation.md)
+We will use GitHub to manage website files, track changes, document feedback through Issues, and maintain the deployed versions of our projects.
 
-### Additional Group Websites
-- [Ceren's Campus Shelf Repository](https://github.com/cs0759/Group-Business-A)
-- [Ceren's Campus Shelf Website](https://cs0759.github.io/Group-Business-A/)
-- [Jeshan's Textbook Store Repository](https://github.com/JeshanFAhmad/textbook-store)
-- [Jeshan's Textbook Store Website](https://jeshanfahmad.github.io/textbook-store/)
+## 8. Final Goal
 
-## 9. Final Goal
+By the end of the project, both websites should provide a working online bookstore experience with book browsing, search functionality, shopping cart management, and demo checkout.
 
-Our goal is to develop functional, visually appealing, and user-friendly websites while demonstrating collaboration and teamwork.
+We also aim to improve our websites through peer testing, feedback, and revisions while gaining experience with GitHub collaboration and website deployment.
 
-Through Everyday, Campus Shelf, and Textbook Store, we will practice website design, e-commerce functionality, GitHub collaboration, testing, and peer feedback. We will use the feedback from our group members to identify problems, improve our websites, and create better user experiences.
+All checkout and payment features are demonstrations only. Neither website processes real payments or fulfills actual orders.
